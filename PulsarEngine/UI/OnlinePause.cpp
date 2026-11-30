@@ -158,7 +158,7 @@ static void CloseOnlineQuitConfirmation(Pages::RaceMenu *page, PageId nextPage) 
 
     page->SetNextPage(nextPage);
 }
-kmCall(0x8085bbc8, CloseOnlineQuitConfirmation);
+kmCall(0x8085bbcc, CloseOnlineQuitConfirmation);
 
 void OnlineHUDVisibilityHook() {
     if (Racedata::sInstance != nullptr && IsOnlineMode(Racedata::sInstance->menusScenario.settings.gamemode)) {

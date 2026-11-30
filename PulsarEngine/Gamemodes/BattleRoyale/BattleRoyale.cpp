@@ -685,7 +685,7 @@ static asmFunc CompareKartCollisionModeWhenBattleRoyale() {
         blr;
     )
 }
-kmCall(0x80570100, CompareKartCollisionModeWhenBattleRoyale);
+kmCall(0x805700fc, CompareKartCollisionModeWhenBattleRoyale);
 kmCall(0x80570494, CompareKartCollisionModeWhenBattleRoyale);
 kmCall(0x805709d4, CompareKartCollisionModeWhenBattleRoyale);
 kmCall(0x80570ba8, CompareKartCollisionModeWhenBattleRoyale);
